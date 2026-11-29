@@ -1,0 +1,58 @@
+{
+  "urdf_vs_dh_fk_max_discrepancy_m": 5.643221055984087e-13,
+  "ik_random_pose_test": {
+    "poses": 1000,
+    "converged": 873,
+    "convergence_rate_pct": 87.3,
+    "pos_error_mm_max": 9.989506517506176e-07,
+    "pos_error_mm_mean": 5.842220989654859e-07,
+    "ori_error_mrad_max": 5.798406471793851e-07,
+    "mean_iterations": 34.51775486827033
+  },
+  "task": {
+    "discs": 3,
+    "moves": 7,
+    "duration_s": 59.95999999999998,
+    "move_list": [
+      "disc0:A->C",
+      "disc1:A->B",
+      "disc0:C->B",
+      "disc2:A->C",
+      "disc0:B->A",
+      "disc1:B->C",
+      "disc0:A->C"
+    ],
+    "target_error_mm_max": 2.788886962843203e-07,
+    "n_targets_checked": 14,
+    "max_joint_speed_rad_s": 1.0800323719926614,
+    "max_velocity_jump_between_samples_rad_s": 0.11435083790273318,
+    "max_joint_accel_rad_s2": 5.877392011191649,
+    "joint_range_deg": {
+      "q1": [
+        -38.622237220680226,
+        38.62223722063698
+      ],
+      "q2": [
+        27.338481238653713,
+        79.56208101215984
+      ],
+      "q3": [
+        -19.23781516561656,
+        0.39754695866574563
+      ],
+      "q4": [
+        -1.9899701063617908e-10,
+        1.98991983441029e-10
+      ],
+      "q5": [
+        -69.3720779250293,
+        -24.41615268102404
+      ],
+      "q6": [
+        -2.0252862568682384e-09,
+        1.2422591271536035e-09
+      ]
+    },
+    "max_tcp_speed_m_s": 0.5298016655116947
+  }
+}
