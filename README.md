@@ -4,12 +4,12 @@
 
 **Author:** Nikkil Prithvin RR  
 **Programme:** B.Tech CCE, Amrita Vishwa Vidyapeetham  
-**Internship:** Fundamentals of Real-World Robotics and Navigation  
+**Internship:** Fundamentals of Real-World Robotics and Navigation(BSERC)  
 **Project code:** ROBOT-M1  
 **Tools:** Python (NumPy, SciPy, Matplotlib), MATLAB Online, URDF  
 **Date:** 29 November 2026
 
-> © 2026 Nikkil Prithvin RR. All rights reserved. Please retain author attribution when referencing or reusing this work. This notice does not technically prevent copying.
+> © 2026 Nikkil Prithvin RR.
 
 ## Abstract
 This report presents a virtual 6-DOF manipulator that autonomously solves a three-disc Tower of Hanoi pick-and-place task. The robot is described using standard D-H parameters and URDF. Forward kinematics and damped least-squares inverse kinematics convert planned waypoints into joint motion. A recursive planner generates seven legal transfers, and clamped cubic splines produce a 60-second trajectory. The supplied tests report 873/1,000 converged random 6-D poses, successful task-target IK, and close MATLAB/Python and URDF/D-H kinematic agreement. Grasping is simulated kinematically; contact physics and hardware validation are outside the current scope.
@@ -120,4 +120,4 @@ MathWorks, Robotics System Toolbox: https://www.mathworks.com/products/robotics.
 
 SciPy documentation, interpolation: https://docs.scipy.org/doc/scipy/reference/interpolate.html
 
-© 2026 Nikkil Prithvin RR. All rights reserved. Please retain author attribution when referencing or reusing this work. This notice does not technically prevent copying.
+© 2026 Nikkil Prithvin RR.
